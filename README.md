@@ -60,3 +60,21 @@ If you want to learn more about building native executables, please consult <htt
 Easily start your REST Web Services
 
 [Related guide section...](https://quarkus.io/guides/getting-started-reactive#reactive-jax-rs-resources)
+
+git --version
+git config --list
+git init
+git add -A
+git commit -m "ddsdd"
+git branch -M main
+git remote add origin -----link
+git push  -u origin main 
+
+
+git config --global user.name ""
+git config --global user.mail ""
+
+git checkout -b taller1
+git add -A
+git commit -m "fff"
+git push -u origin taller1
